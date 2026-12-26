@@ -1,8 +1,13 @@
 {
-  "version": "0.8.2",
-  "sha256": "d5449d64dae3183c83d30396495897531089cccf17f4e7dfe1f37ad7eb434d92",
-  "size": 1767124,
-  "updatedAt": "2026-12-26T16:25:58Z",
+  "version": "0.9.0",
+  "sha256": "a2f7b1af3740e3c251532b03e7ea94cafc33f9e345d5cf8dba4bdffb633543cd",
+  "size": 1769356,
+  "updatedAt": "2026-12-26T16:52:57Z",
+  "neoforge": {
+    "url": "https://github.com/aqky29/otw-music-mod/releases/download/latest/OTWMusic-NeoForge.jar",
+    "sha256": "e0df26f8dd3473162fe4f9f2a3a366764cd8c6b350d25e5f45a225be858829aa",
+    "size": 1760973
+  },
   "url": "https://github.com/aqky29/otw-music-mod/releases/download/latest/OTWMusic.jar",
   "rawUrl": "https://raw.githubusercontent.com/aqky29/otw-music-mod/main/OTWMusic.jar"
 }

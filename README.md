@@ -9,9 +9,9 @@ Mod client untuk Minecraft Java 26.3 dan 26.4 dengan Java 25. Unduh **satu** JAR
 
 Tutup game, ganti JAR OTW Music lama di folder `mods` profil yang dipakai, lalu buka Minecraft. Jangan pasang kedua JAR pada satu profil. Versi NeoForge berjalan tanpa Fabric API. Pengaturan dan playlist tersimpan di folder `config` masing-masing profil.
 
-## Pembaruan 0.9.0
+## Pembaruan 0.9.1
 
-Saat mendengarkan zona, HUD menampilkan dua lagu berikutnya. Buka `/music` dan klik **Antrean** di pemutar bawah atau kartu **Zona** untuk melihat daftar putar bersama, dimulai dari lagu yang sedang diputar. Gulir atau gunakan panah untuk melihat semua lagu. Tombol **+** menyimpan lagu ke playlist pribadi tanpa mengubah siaran. Gunakan `/music queue` untuk melihat urutan di chat.
+HUD dan tab Lirik tidak menampilkan lagu berikutnya. Di tab Lirik, sampul, progres, kontrol putar, dan volume berada di kiri. Lirik dan pengaturan waktu berada di kanan. Buka `/music` dan klik **Antrean** di pemutar bawah atau kartu **Zona** untuk melihat daftar putar bersama, dimulai dari lagu yang sedang diputar. Gulir atau gunakan panah untuk melihat semua lagu. Tombol **+** menyimpan lagu ke playlist pribadi tanpa mengubah siaran. Gunakan `/music queue` untuk melihat urutan di chat.
 
 ## Pemutar
 
@@ -23,7 +23,7 @@ Autoplay pribadi menyiapkan lagu berikutnya setelah kamu memilih hasil pencarian
 
 Buka Playlist, pilih Baru, masukkan nama dan tekan Buat. Pilih playlist tujuan dengan mengeklik namanya, lalu klik + di samping lagu. Klik tanda centang untuk menghapus lagu dari playlist terpilih. Riwayat dan playlist disimpan per akun di perangkat ini. Tab Lirik dan Kontrol tetap bisa dibuka saat lagu diputar.
 
-Zona streaming satu lagu dengan durasi yang diketahui mendapat antrean bersama berisi lagu awal dan hingga 12 rekomendasi dari backend OTW Music terbaru jika tersedia. Antrean diulang setelah lagu terakhir. Semua pemain perlu versi 0.9.0 agar saat masuk mereka mengikuti lagu dan posisi yang sama. Playlist folder lokal dan siaran live tidak memakai jadwal ini. Tombol sebelumnya dan berikutnya tidak mengubah jadwal zona. Autoplay pribadi tetap terpisah.
+Zona streaming satu lagu dengan durasi yang diketahui mendapat antrean bersama berisi lagu awal dan hingga 12 rekomendasi dari backend OTW Music terbaru jika tersedia. Antrean diulang setelah lagu terakhir. Semua pemain perlu versi 0.9.0 atau lebih baru agar saat masuk mereka mengikuti lagu dan posisi yang sama. Playlist folder lokal dan siaran live tidak memakai jadwal ini. Tombol sebelumnya dan berikutnya tidak mengubah jadwal zona. Autoplay pribadi tetap terpisah.
 
 Kontrol mencakup putar, jeda, sebelumnya, berikutnya, stop, volume, bisu, HUD, Radio pribadi, party, dan zona. Saat dalam party, tombol sebelumnya dan berikutnya mengubah lagu untuk semua pendengar. Stop menonaktifkan party dan zona untukmu.
 

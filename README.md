@@ -13,11 +13,16 @@ Distribusi file `.jar` untuk **OTW Music** (Fabric Client Mod).
 2. Letakkan `OTWMusic.jar` ke dalam folder `.minecraft/mods/`.
 3. Jalankan Minecraft.
 
-## Pembaruan 0.6.0
+## Pembaruan 0.7.0
 
-Tutup Minecraft, ganti JAR lama di folder mods, lalu jalankan kembali game. Pastikan daftar mod menampilkan OTW Music 0.6.0.
+Tutup Minecraft, ganti JAR lama di folder mods, lalu jalankan kembali game. Pastikan daftar mod menampilkan OTW Music 0.7.0.
 
-Buka panel dengan `/music` atau `/music panel`. Masukkan judul atau tautan video lalu tekan Enter. Kontrol mencakup putar, jeda, sebelumnya, berikutnya, stop, volume, bisu, HUD, Radio pribadi, party, dan zona. Saat dalam party, tombol sebelumnya dan berikutnya mengubah lagu untuk semua pendengar. Stop menonaktifkan party dan zona untukmu.
+Buka panel dengan `/music` atau `/music panel`. Beranda menampilkan riwayat dan lagu zona. Ketik judul atau artis di Cari untuk melihat hasil langsung. Klik lagu untuk mendengarkan atau tekan Enter untuk hasil pertama.
+
+Buka Playlist, pilih Baru, masukkan nama dan tekan Buat. Pilih playlist tujuan dengan mengeklik namanya, lalu klik + di samping lagu. Klik tanda centang untuk menghapus lagu dari playlist terpilih. Riwayat dan playlist disimpan per akun di perangkat ini. Tab Lirik dan Kontrol tetap bisa dibuka saat lagu diputar.
+
+Pemain yang masuk belakangan mengikuti posisi party atau zona satu lagu streaming dengan durasi diketahui. Gunakan versi 0.7.0 di semua klien. Zona lama memakai siklus jam bersama. Zona yang dibuat backend terbaru memakai waktu pembuatan sebagai awal lagu. Siaran live dan folder lokal tidak mendukung sinkronisasi ini.
+ Kontrol mencakup putar, jeda, sebelumnya, berikutnya, stop, volume, bisu, HUD, Radio pribadi, party, dan zona. Saat dalam party, tombol sebelumnya dan berikutnya mengubah lagu untuk semua pendengar. Stop menonaktifkan party dan zona untukmu.
 
 Jika lirik terlambat, gunakan +50 untuk memajukannya 50 ms. Gunakan −50 jika terlalu cepat. Reset mengembalikan offset ke nol. Offset dan pengaturan HUD disimpan per akun. Untuk video, klien meminta gambar sampul ke i.ytimg.com. Equalizer tampil saat gambar tidak tersedia.
 

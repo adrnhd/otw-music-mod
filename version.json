@@ -1,8 +1,8 @@
 {
-  "version": "0.6.0",
-  "sha256": "c118132eacbdf04b5917355b30b25ec39bcd339a0179de7efae9cca3f678cf75",
-  "size": 896854,
-  "updatedAt": "2026-12-26T14:20:17Z",
+  "version": "0.7.0",
+  "sha256": "28c06f8357d8af69dc8f886dcdc112208e7d23640052782bdfcdfecf28216665",
+  "size": 905219,
+  "updatedAt": "2026-12-26T14:28:47Z",
   "url": "https://github.com/aqky29/otw-music-mod/releases/download/latest/OTWMusic.jar",
   "rawUrl": "https://raw.githubusercontent.com/aqky29/otw-music-mod/main/OTWMusic.jar"
 }

@@ -13,10 +13,24 @@ Distribusi file `.jar` untuk **OTW Music** (Fabric Client Mod).
 2. Letakkan `OTWMusic.jar` ke dalam folder `.minecraft/mods/`.
 3. Jalankan Minecraft.
 
-## Auto-Update
+## Pembaruan 0.5.2
 
-Mod ini otomatis memeriksa pembaruan dari repository ini setiap kali Minecraft dijalankan:
-- Jika ada versi/build terbaru, `OTWMusic.jar` akan diunduh di latar belakang dan diverifikasi dengan SHA-256.
-- File mod akan diganti otomatis saat Minecraft ditutup, sehingga langsung aktif pada restart berikutnya.
-- Gunakan `/music update` di dalam game untuk mengecek update secara manual.
-- Untuk menonaktifkan auto-update, buat file `config/otwmusic-update.txt` berisi `off`.
+Tutup Minecraft, ganti JAR lama di folder mods, lalu jalankan kembali game. Pastikan daftar mod menampilkan OTW Music 0.5.2.
+
+Panel lirik memakai animasi sapuan warna. Mod menggunakan timestamp dari sumber lirik bila tersedia dan memperkirakan waktu suku kata untuk baris yang hanya punya satu timestamp.
+
+## Kontrol pribadi
+
+| Perintah | Efek untuk pemain yang mengetik |
+| --- | --- |
+| `/music stop` | Menghentikan pemutaran dan menonaktifkan party serta zona sampai bergabung kembali |
+| `/music party leave` atau `/music party join` | Keluar dari siaran global atau ikut kembali |
+| `/music zone leave` atau `/music zone join` | Menonaktifkan atau mengaktifkan musik zona |
+| `/music play <judul>` | Memutar musik pribadi tanpa diambil alih siaran global |
+| `/music radio on` atau `/music radio off` | Mengatur rekomendasi pribadi |
+
+Pilihan mendengarkan party, zona, dan Radio disimpan per akun di perangkat ini. Alias `area` berlaku untuk `zone`. Gunakan `leave` untuk keluar sendiri. Perintah `/music zone stop` menghapus zona untuk semua pemain.
+
+## Kontrol bersama
+
+`/music party radio on` dan `/music party radio off` mengatur rekomendasi seluruh siaran pada backend terbaru. Radio awalnya nonaktif. Menonaktifkan Radio menghapus rekomendasi berikutnya dan mempertahankan lagu yang sedang diputar. `/music all stop` menghentikan siaran untuk semua pemain.

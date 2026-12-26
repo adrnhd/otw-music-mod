@@ -9,7 +9,11 @@ Mod client untuk Minecraft Java 26.3 dan 26.4 dengan Java 25. Unduh **satu** JAR
 
 Tutup game, ganti JAR OTW Music lama di folder `mods` profil yang dipakai, lalu buka Minecraft. Jangan pasang kedua JAR pada satu profil. Versi NeoForge berjalan tanpa Fabric API. Pengaturan dan playlist tersimpan di folder `config` masing-masing profil.
 
-## Pembaruan 0.9.1
+## Pembaruan 0.9.2
+
+Lagu tidak lagi terputus sekitar satu menit setelah mulai. Mod sekarang mengunduh lagu lebih dulu, lalu memutarnya dari memori. Jika koneksi tetap terputus, lagu pribadi dilanjutkan dari posisi terakhir, sedangkan zona dan party menyambung kembali ke jadwal bersama.
+
+## Antrean dan lirik
 
 HUD dan tab Lirik tidak menampilkan lagu berikutnya. Di tab Lirik, sampul, progres, kontrol putar, dan volume berada di kiri. Lirik dan pengaturan waktu berada di kanan. Buka `/music` dan klik **Antrean** di pemutar bawah atau kartu **Zona** untuk melihat daftar putar bersama, dimulai dari lagu yang sedang diputar. Gulir atau gunakan panah untuk melihat semua lagu. Tombol **+** menyimpan lagu ke playlist pribadi tanpa mengubah siaran. Gunakan `/music queue` untuk melihat urutan di chat.
 

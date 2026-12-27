@@ -1,4 +1,4 @@
-# OTW Music v1.0.0 Stable
+# OTW Music v1.0.1 · Quick Zone
 
 Mod client untuk Minecraft Java 26.3 dan 26.4 dengan Java 25. Unduh **satu** JAR sesuai loader profil Minecraft yang kamu pakai.
 
@@ -9,17 +9,29 @@ Mod client untuk Minecraft Java 26.3 dan 26.4 dengan Java 25. Unduh **satu** JAR
 
 Tutup game, ganti JAR OTW Music lama di folder `mods` profil yang dipakai, lalu buka Minecraft. Jangan pasang kedua JAR pada satu profil. Versi NeoForge berjalan tanpa Fabric API. Pengaturan dan playlist tersimpan di folder `config` masing-masing profil.
 
-## Yang baru di v1.0.0
+## Jadikan Zona
+
+Saat memutar lagu pribadi, buka `/music` dan klik **Jadikan Zona** di sebelah tombol lagu berikutnya. Di jendela kecil tombolnya berada di atas kontrol volume. Beri nama zona, atur ukuran dan volume dasar, lalu pilih **Buat Zona**. Pusat zona mengikuti posisimu saat konfirmasi.
+
+- **Lanjut dari** memakai posisi ketika kamu mengonfirmasi. Jika lagu sedang di 2:35, pendengar mengikuti posisi itu. Matikan untuk mengulang dari awal.
+- **Bagikan lirik dan offset** menyalin sumber atau versi lirik yang dipilih dan koreksi waktu lagu pertama. Lirik tempelan hanya dibagikan jika kamu mengaktifkan opsi ini secara sengaja. Teksnya bisa dibaca lewat server.
+- **Sertakan antrean** menyertakan urutan yang tersedia ketika dialog dibuka, mulai dari lagu sekarang. Opsi ini awalnya mati. Setelah lagu terakhir, antrean diulang. Jika hanya satu lagu dipilih, lagu itu diulang.
+
+Quick Zone memerlukan backend musik yang mendukung `/zones/quick`. Pemutar pribadi tetap berjalan jika penyimpanan gagal. Zona mendukung hingga 200 lagu streaming dengan ID video dan durasi yang diketahui. Siaran live, file lokal, dan entri add-on tanpa ID video dilewati. Jumlah lagu yang dilewati terlihat di dialog.
+
+Gunakan nama baru atau pilih zona milikmu. Mengganti zona yang sudah ada memerlukan konfirmasi. Volume pribadi, mute, dan pengaturan audio Minecraft setiap pendengar tetap berlaku.
+
+## Fitur v1.0.0
 
 - **Kontrol zona** — Host bisa membagikan pilihan lirik dan offset per lagu, serta mengatur volume dasar zona. Pendengar tetap bisa memilih lirik pribadi, mengatur volume sendiri, atau mematikan suara.
 - **Adaptive Cinematic** — Kamera saat AFK menyesuaikan jarak dengan ruang sekitar dan mengikuti waktu lirik serta ketukan yang terdeteksi. Coba lewat **Tampilan → Lainnya → Preview 30 dtk**.
 - **Audio pribadi** — Mode otomatis dapat beralih ke FLAC bila tersedia dari server. Cek format yang sedang diputar di **Pengaturan**.
 
-## Dari lagu pribadi ke zona
+## Perintah zona
 
-Saat lagu streaming diputar, ketik `/music zone set base 30` untuk membuat zona 30 × 30 blok di posisimu. Lagu dimulai dari awal. Gunakan `/music zone join` untuk mendengarkan dan `/music zone here` untuk memeriksa zona.
+Sebagai alternatif, ketik `/music zone set base 30` untuk membuat zona 30 × 30 blok di posisimu. Lagu dimulai dari awal. Gunakan `/music zone join` untuk mendengarkan dan `/music zone here` untuk memeriksa zona.
 
-Kontrol host memerlukan backend yang mendukung fitur ini dan client v1.0.0 pada setiap pemain yang ingin ikut. Untuk zona lama tanpa host, gunakan `/music zone play <judul atau tautan>` dari dalam zona untuk mengganti lagu sekaligus mendaftarkan host. Simpan file `.zone-key` milik profilmu saat pindah perangkat. Jangan membagikan kunci tersebut.
+Kontrol host memerlukan backend yang mendukung fitur ini dan client minimal v1.0.0 pada setiap pemain yang ingin ikut. Untuk zona lama tanpa host, gunakan `/music zone play <judul atau tautan>` dari dalam zona untuk mengganti lagu sekaligus mendaftarkan host. Simpan file `.zone-key` milik profilmu saat pindah perangkat. Jangan membagikan kunci tersebut.
 
 | Perintah | Fungsi |
 | --- | --- |

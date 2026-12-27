@@ -1,4 +1,4 @@
-# OTW Music
+# OTW Music v1.0.0 Stable
 
 Mod client untuk Minecraft Java 26.3 dan 26.4 dengan Java 25. Unduh **satu** JAR sesuai loader profil Minecraft yang kamu pakai.
 
@@ -9,23 +9,41 @@ Mod client untuk Minecraft Java 26.3 dan 26.4 dengan Java 25. Unduh **satu** JAR
 
 Tutup game, ganti JAR OTW Music lama di folder `mods` profil yang dipakai, lalu buka Minecraft. Jangan pasang kedua JAR pada satu profil. Versi NeoForge berjalan tanpa Fabric API. Pengaturan dan playlist tersimpan di folder `config` masing-masing profil.
 
-## Pembaruan 0.9.2
+## Yang baru di v1.0.0
 
-Lagu tidak lagi terputus sekitar satu menit setelah mulai. Mod sekarang mengunduh lagu lebih dulu, lalu memutarnya dari memori. Jika koneksi tetap terputus, lagu pribadi dilanjutkan dari posisi terakhir, sedangkan zona dan party menyambung kembali ke jadwal bersama.
+- **Kontrol zona** — Host bisa membagikan pilihan lirik dan offset per lagu, serta mengatur volume dasar zona. Pendengar tetap bisa memilih lirik pribadi, mengatur volume sendiri, atau mematikan suara.
+- **Adaptive Cinematic** — Kamera saat AFK menyesuaikan jarak dengan ruang sekitar dan mengikuti waktu lirik serta ketukan yang terdeteksi. Coba lewat **Tampilan → Lainnya → Preview 30 dtk**.
+- **Audio pribadi** — Mode otomatis dapat beralih ke FLAC bila tersedia dari server. Cek format yang sedang diputar di **Pengaturan**.
+
+## Dari lagu pribadi ke zona
+
+Saat lagu streaming diputar, ketik `/music zone set base 30` untuk membuat zona 30 × 30 blok di posisimu. Lagu dimulai dari awal. Gunakan `/music zone join` untuk mendengarkan dan `/music zone here` untuk memeriksa zona.
+
+Kontrol host memerlukan backend yang mendukung fitur ini dan client v1.0.0 pada setiap pemain yang ingin ikut. Untuk zona lama tanpa host, gunakan `/music zone play <judul atau tautan>` dari dalam zona untuk mengganti lagu sekaligus mendaftarkan host. Simpan file `.zone-key` milik profilmu saat pindah perangkat. Jangan membagikan kunci tersebut.
+
+| Perintah | Fungsi |
+| --- | --- |
+| `/music zone volume 80` | Host mengatur volume dasar zona ke 80% |
+| `/music zone offset -200` | Host memundurkan tampilan lirik lagu ini 200 ms |
+| `/music zone lyrics personal` | Menggunakan lirik pribadi |
+| `/music zone lyrics zone` | Mengikuti lirik zona atau membagikan perubahan sebagai host |
+| `/music update` | Memeriksa pembaruan mod |
+
+Di tab **Lirik**, perhatikan tulisan **Host · Perubahan dibagikan**. Setelah dikonfirmasi, lirik yang ditempel ke zona dapat dibaca melalui server. Pilih **Pakai pribadi** bila perubahan hanya untukmu.
 
 ## Antrean dan lirik
 
-HUD dan tab Lirik tidak menampilkan lagu berikutnya. Di tab Lirik, sampul, progres, kontrol putar, dan volume berada di kiri. Lirik dan pengaturan waktu berada di kanan. Buka `/music` dan klik **Antrean** di pemutar bawah atau kartu **Zona** untuk melihat daftar putar bersama, dimulai dari lagu yang sedang diputar. Gulir atau gunakan panah untuk melihat semua lagu. Tombol **+** menyimpan lagu ke playlist pribadi tanpa mengubah siaran. Gunakan `/music queue` untuk melihat urutan di chat.
+Gunakan tab **Lirik** untuk memilih sumber dan menyesuaikan waktu per lagu. Buka `/music` dan klik **Antrean** di pemutar bawah atau kartu **Zona** untuk melihat daftar putar bersama, dimulai dari lagu yang sedang diputar. Gulir atau gunakan panah untuk melihat semua lagu. Tombol **+** menyimpan lagu ke playlist pribadi tanpa mengubah siaran. Gunakan `/music queue` untuk melihat urutan di chat.
 
 ## Pemutar
 
-Buka panel dengan `/music` atau `/music panel`. Beranda menampilkan kartu Pilihan untukmu, riwayat putar, dan pilihan suasana. Gunakan roda mouse untuk menggulir, klik panah untuk melihat kartu berikutnya. Saat tidak mengikuti zona, kartu Zona menampilkan lagu area yang bisa diputar pribadi. Untuk mengikuti siaran area gunakan Kontrol atau `/music zone join`. Ketik judul atau artis di Cari untuk melihat hasil langsung. Klik lagu untuk mendengarkan atau tekan Enter untuk hasil pertama.
+Buka panel dengan `/music` atau `/music panel`. Beranda menampilkan kartu Pilihan untukmu, riwayat putar, dan pilihan suasana. Gunakan roda mouse untuk menggulir, klik panah untuk melihat kartu berikutnya. Saat tidak mengikuti zona, kartu Zona menampilkan lagu area yang bisa diputar pribadi. Untuk mengikuti siaran area gunakan Pengaturan atau `/music zone join`. Ketik judul atau artis di Cari untuk melihat hasil langsung. Klik lagu untuk mendengarkan atau tekan Enter untuk hasil pertama.
 
-Saat panel terbuka, F1 sampai F5 memilih Beranda, Cari, Playlist, Lirik dan Kontrol. Sampul utama menggunakan versi resolusi tinggi jika tersedia.
+Saat panel terbuka, F1 sampai F6 memilih Beranda, Cari, Playlist, Lirik, Tampilan, dan Pengaturan. Sampul utama menggunakan versi resolusi tinggi jika tersedia.
 
-Autoplay pribadi menyiapkan lagu berikutnya setelah kamu memilih hasil pencarian. Jika rekomendasi kosong, mod mencoba hasil pencarian lain. Atur dari Kontrol → Autoplay atau `/music radio on` dan `/music radio off`. Preferensi lama dipertahankan. Playlist mengikuti urutannya sendiri. Autoplay pribadi tidak mengubah siaran party atau zona.
+Autoplay pribadi menyiapkan lagu berikutnya setelah kamu memilih hasil pencarian. Jika rekomendasi kosong, mod mencoba hasil pencarian lain. Atur dari Pengaturan → Autoplay atau `/music radio on` dan `/music radio off`. Preferensi lama dipertahankan. Playlist mengikuti urutannya sendiri. Autoplay pribadi tidak mengubah siaran party atau zona.
 
-Buka Playlist, pilih Baru, masukkan nama dan tekan Buat. Pilih playlist tujuan dengan mengeklik namanya, lalu klik + di samping lagu. Klik tanda centang untuk menghapus lagu dari playlist terpilih. Riwayat dan playlist disimpan per akun di perangkat ini. Tab Lirik dan Kontrol tetap bisa dibuka saat lagu diputar.
+Buka Playlist, pilih Baru, masukkan nama dan tekan Buat. Pilih playlist tujuan dengan mengeklik namanya, lalu klik + di samping lagu. Klik tanda centang untuk menghapus lagu dari playlist terpilih. Riwayat dan playlist disimpan per akun di perangkat ini. Tab Lirik dan Pengaturan tetap bisa dibuka saat lagu diputar.
 
 Zona streaming satu lagu dengan durasi yang diketahui mendapat antrean bersama berisi lagu awal dan hingga 12 rekomendasi dari backend OTW Music terbaru jika tersedia. Antrean diulang setelah lagu terakhir. Semua pemain perlu versi 0.9.0 atau lebih baru agar saat masuk mereka mengikuti lagu dan posisi yang sama. Playlist folder lokal dan siaran live tidak memakai jadwal ini. Tombol sebelumnya dan berikutnya tidak mengubah jadwal zona. Autoplay pribadi tetap terpisah.
 
@@ -45,7 +63,7 @@ Panel lirik memakai animasi sapuan warna. Mod menggunakan timestamp dari sumber 
 | `/music play <judul>` | Memutar musik pribadi tanpa diambil alih siaran global |
 | `/music radio on` atau `/music radio off` | Mengatur rekomendasi pribadi |
 
-Pilihan mendengarkan party, zona, dan Radio disimpan per akun di perangkat ini. Alias `area` berlaku untuk `zone`. Gunakan `leave` untuk keluar sendiri. Perintah `/music zone stop` menghapus zona untuk semua pemain.
+Pilihan mendengarkan party, zona, dan Radio disimpan per akun di perangkat ini. Alias `area` berlaku untuk `zone`. Gunakan `leave` untuk keluar sendiri. Host dapat menggunakan `/music zone stop` untuk menghapus zona bagi semua pemain.
 
 ## Kontrol bersama
 
